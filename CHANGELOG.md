@@ -1,5 +1,20 @@
 # Changelog
 
+<!-- changesets: quiet-points-turn.md,sveltekit-static-multi-import.md -->
+## 2026-12-27
+
+### Highlights
+- explain flag exit code
+- fix: detect every variable in multiname and multiline SvelteKit
+
+### Package Releases
+- dotenv-diff: patch
+
+### Full Changelog
+Package | Release type
+--- | ---
+dotenv-diff | patch
+
 <!-- changesets: globstar-patterns.md,multiline-values.md,secret-detection-patterns.md -->
 ## 2026-12-17
 

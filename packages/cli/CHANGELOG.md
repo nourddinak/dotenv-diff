@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.6.3
+
+### Patch Changes
+
+- 2007e2c: explain flag exit code
+- 1adbce9: fix: detect every variable in multiname and multiline SvelteKit
+
 ## 3.6.2
 
 ### Patch Changes
